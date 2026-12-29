@@ -11,6 +11,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(__dirname, "index.html"),
+        portfolio: resolve(__dirname, "portfolio/index.html"),
         site: resolve(__dirname, "site/index.html"),
       },
     },

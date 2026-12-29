@@ -1,6 +1,6 @@
 {
  "owner": "zachriek",
- "fetchedAt": "2026-11-26T03:48:53.980Z",
+ "fetchedAt": "2026-12-29T04:14:24.654Z",
  "about": {
   "name": "Zachrie Kurniawan",
   "role": "Web Developer & Tech Enthusiast",
@@ -16,7 +16,7 @@
    "[Email](mailto:zachrie2005@gmail.com)",
    "[GitHub](https://github.com/zachriek)",
    "[LinkedIn](https://www.linkedin.com/in/zachriek)",
-   "[Portfolio](https://zachriek.vercel.app)"
+   "[Portfolio](https://zachriek.ai.id)"
   ]
  },
  "palettes": [
@@ -489,7 +489,7 @@
   },
   {
    "label": "Portfolio",
-   "url": "https://zachriek.vercel.app"
+   "url": "https://zachriek.ai.id"
   }
  ]
 }

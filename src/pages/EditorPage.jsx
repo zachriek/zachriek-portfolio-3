@@ -44,7 +44,7 @@ function EditorWorkspace() {
   return (
     <>
       <main className="stage" ref={stageRef}>
-        <FrameHeader brandTip="back to the intro" />
+        <FrameHeader brandTip="back to home" />
         <h1 className="sr-only">{identity.domain} — experience, education, achievements, tools and themes.</h1>
         <EditorShell drawerOpen={drawerOpen} onToggleDrawer={handleToggleDrawer} />
         <StatusBar wormOn={wormOn} onToggleWorm={handleToggleWorm} />

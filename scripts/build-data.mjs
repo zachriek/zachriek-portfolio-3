@@ -36,6 +36,14 @@ function syncIdentity() {
     .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${domain} — ${tagline}">`);
   writeRoot("index.html", idx);
 
+  if (fs.existsSync(path.join(ROOT, "portfolio/index.html"))) {
+    let pIdx = read("portfolio/index.html");
+    pIdx = pIdx
+      .replace(/<title>[^<]*<\/title>/, `<title>${domain} — portfolio</title>`)
+      .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${domain} — ${tagline}">`);
+    writeRoot("portfolio/index.html", pIdx);
+  }
+
   let sIdx = read("site/index.html");
   sIdx = sIdx
     .replace(/<title>[^<]*<\/title>/, `<title>${domain}</title>`)

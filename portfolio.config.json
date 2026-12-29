@@ -3,7 +3,7 @@
     "name": "Zachrie Kurniawan",
     "barTitle": "ZACHRIE KURNIAWAN",
     "terminalUser": "zachriek",
-    "domain": "zachriek.vercel.app",
+    "domain": "zachriek.ai.id",
     "tagline": "web developer & tech enthusiast.",
     "github": "zachriek",
     "storagePrefix": "zachriek"
@@ -28,9 +28,79 @@
     },
     {
       "label": "Portfolio",
-      "url": "https://zachriek.vercel.app"
+      "url": "https://zachriek.ai.id"
     }
   ],
+  "portal": {
+    "primary": [
+      {
+        "label": "Portfolio",
+        "href": "/portfolio/",
+        "display": "zachriek.ai.id/portfolio",
+        "note": "interactive code-wall & neovim editor",
+        "tag": "enter ↩",
+        "internal": true
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/zachriek",
+        "display": "linkedin.com/in/zachriek",
+        "note": "experience, background & network",
+        "tag": "profile ↗",
+        "internal": false
+      }
+    ],
+    "others": [
+      {
+        "label": "Cetak Berkas PSTI",
+        "href": "https://seminar.zachriek.ai.id",
+        "display": "seminar.zachriek.ai.id",
+        "group": "project"
+      },
+      {
+        "label": "ASCII",
+        "href": "https://ascii.zachriek.ai.id",
+        "display": "ascii.zachriek.ai.id",
+        "group": "project"
+      },
+      {
+        "label": "Bibliotheca Gutenberg",
+        "href": "https://gutenberg.zachriek.ai.id",
+        "display": "gutenberg.zachriek.ai.id",
+        "group": "project"
+      },
+      {
+        "label": "E-Qur'an",
+        "href": "https://e-quran.zachriek.ai.id",
+        "display": "e-quran.zachriek.ai.id",
+        "group": "project"
+      },
+      {
+        "label": "Archive Genocide",
+        "href": "https://archive-genocide.zachriek.ai.id",
+        "display": "archive-genocide.zachriek.ai.id",
+        "group": "project"
+      },
+      {
+        "label": "Github",
+        "href": "https://github.com/zachriek",
+        "display": "github.com/zachriek",
+        "group": "channel"
+      },
+      {
+        "label": "Medium",
+        "href": "https://medium.com/@zachriek",
+        "display": "medium.com/@zachriek",
+        "group": "channel"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://www.youtube.com/@zachriek",
+        "display": "youtube.com/@zachriek",
+        "group": "channel"
+      }
+    ]
+  },
   "work": [
     {
       "when": "01/2024 – 02/2024",
@@ -155,26 +225,86 @@
   ],
   "skills": {
     "languages": [
-      { "name": "JavaScript", "level": 0.92, "focus": "frontend & fullstack" },
-      { "name": "TypeScript", "level": 0.88, "focus": "typed web apps" },
-      { "name": "PHP", "level": 0.80, "focus": "Laravel & web backends" },
-      { "name": "HTML5", "level": 0.94, "focus": "semantic web markup" },
-      { "name": "CSS3", "level": 0.90, "focus": "responsive UI & motion" },
-      { "name": "Python", "level": 0.72, "focus": "scripting & security" }
+      {
+        "name": "JavaScript",
+        "level": 0.92,
+        "focus": "frontend & fullstack"
+      },
+      {
+        "name": "TypeScript",
+        "level": 0.88,
+        "focus": "typed web apps"
+      },
+      {
+        "name": "PHP",
+        "level": 0.80,
+        "focus": "Laravel & web backends"
+      },
+      {
+        "name": "HTML5",
+        "level": 0.94,
+        "focus": "semantic web markup"
+      },
+      {
+        "name": "CSS3",
+        "level": 0.90,
+        "focus": "responsive UI & motion"
+      },
+      {
+        "name": "Python",
+        "level": 0.72,
+        "focus": "scripting & security"
+      }
     ],
     "tools": [
-      { "name": "React", "note": "UI" },
-      { "name": "Vue", "note": "UI" },
-      { "name": "Laravel", "note": "Backend" },
-      { "name": "Next.js", "note": "Fullstack" },
-      { "name": "Node.js", "note": "Runtime" },
-      { "name": "Tailwind CSS", "note": "Styling" },
-      { "name": "PostgreSQL", "note": "DB" },
-      { "name": "MySQL", "note": "DB" },
-      { "name": "Linux", "note": "OS" },
-      { "name": "Git", "note": "VCS" },
-      { "name": "Vite", "note": "Build" },
-      { "name": "Docker", "note": "Ops" }
+      {
+        "name": "React",
+        "note": "UI"
+      },
+      {
+        "name": "Vue",
+        "note": "UI"
+      },
+      {
+        "name": "Laravel",
+        "note": "Backend"
+      },
+      {
+        "name": "Next.js",
+        "note": "Fullstack"
+      },
+      {
+        "name": "Node.js",
+        "note": "Runtime"
+      },
+      {
+        "name": "Tailwind CSS",
+        "note": "Styling"
+      },
+      {
+        "name": "PostgreSQL",
+        "note": "DB"
+      },
+      {
+        "name": "MySQL",
+        "note": "DB"
+      },
+      {
+        "name": "Linux",
+        "note": "OS"
+      },
+      {
+        "name": "Git",
+        "note": "VCS"
+      },
+      {
+        "name": "Vite",
+        "note": "Build"
+      },
+      {
+        "name": "Docker",
+        "note": "Ops"
+      }
     ]
   },
   "siteStack": [
