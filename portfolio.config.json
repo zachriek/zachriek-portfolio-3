@@ -82,6 +82,12 @@
         "group": "project"
       },
       {
+        "label": "Archive Epstein",
+        "href": "https://archive-epstein.zachriek.ai.id",
+        "display": "archive-epstein.zachriek.ai.id",
+        "group": "project"
+      },
+      {
         "label": "Github",
         "href": "https://github.com/zachriek",
         "display": "github.com/zachriek",
